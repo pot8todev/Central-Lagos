@@ -1,0 +1,8 @@
+
+
+[tools]
+python = "latest"
+
+[tasks.init]
+description = "Start Central Lagos locally"
+run = "python -m http.server 8000"
